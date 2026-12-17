@@ -1,0 +1,21 @@
+{
+  "primary_language": "fi",
+  "switches": [
+    {
+      "start_sec": 19.0,
+      "end_sec": 23.0,
+      "from_lang": "fi",
+      "to_lang": "en",
+      "note": "Language switch to English detected during verification; original transcript incorrectly transcribed as Finnish."
+    },
+    {
+      "start_sec": 23.0,
+      "end_sec": 27.0,
+      "from_lang": "en",
+      "to_lang": "en",
+      "note": "Continued English speech; original transcript incorrectly transcribed as Finnish."
+    }
+  ],
+  "low_confidence_segments": [],
+  "verification_notes": "Verified first and last segments. Detected significant language drift starting at 19.0s where the audio switches to English, which the original TranscriberAgent failed to identify, attempting to force Finnish transcription on English speech."
+}

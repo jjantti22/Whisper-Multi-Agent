@@ -1,0 +1,9 @@
+Source File: samples/test.wav
+Primary Detected Language: fi
+
+[000.00s - 005.00s] Hyvät uudistukset projektiin. Mikko lopettaa raportin viikossa.
+[005.00s - 009.00s] Me päätimme käyttää Google ADK-pipeliä.
+[009.00s - 016.00s] Minä päivitän Readme-tiedoston huomenna, jo poistat API-avaimen koodista.
+[016.00s - 019.00s] Yksi avaava kysymys.
+[019.00s - 023.00s] Voitko me osoittaa ZIP-kortin tai public github-linkin?
+[023.00s - 027.00s] Päätetään se ensi huomenta.

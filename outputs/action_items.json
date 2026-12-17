@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    {
+      "task": "Finish the report (lopettaa raportin)",
+      "owner": "Mikko",
+      "deadline": "within a week (viikossa)"
+    },
+    {
+      "task": "Update the Readme file (päivitän Readme-tiedoston)",
+      "owner": "Speaker (Minä)",
+      "deadline": "tomorrow (huomenna)"
+    },
+    {
+      "task": "Remove API key from code (poistat API-avaimen koodista)",
+      "owner": "Addressee",
+      "deadline": null
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "Use Google ADK pipeline (käyttää Google ADK-pipeliä)",
+      "date": null
+    }
+  ],
+  "open_questions": [
+    {
+      "question": "Can you point to a ZIP card or a public GitHub link? (Voitko me osoittaa ZIP-kortin tai public github-linkin?)",
+      "status": "To be decided tomorrow morning (Päätetään se ensi huomenta)"
+    }
+  ]
+}
