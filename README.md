@@ -62,10 +62,3 @@ All generated artifacts (`transcript.txt`, `language_report.json`, `action_items
 
 Running the script again overwrites output files with the same names.
 
-## Design Decisions
-
-In `agents.py`, the pipeline combines ADK's `SequentialAgent`, `ParallelAgent`, and `LoopAgent` (max 4 iterations) to run transcription first, then language auditing and action extraction concurrently, and finally iterative drafting and review. All reasoning agents use Lehmus AI's Gemma 4 31B model via `LiteLlm` and share context through ADK session state, while only `QualityCriticAgent` holds `exit_loop` to stop the review loop once the briefing passes checks. In `tools.py`, `transcribe_audio` calls `whisper-large-v3` with `verbose_json` timestamps and confidence metrics, and `verify_audio_slice` uses `ffmpeg` to re-check the first, last, and any suspicious segments against language drift.
-
-## Observations on the Sample Run
-
-The sample run on `samples/test.wav` (27-second bilingual project update clip) finished in 1 review round before `QualityCriticAgent` called `exit_loop`. Whisper initially locked onto Finnish for the full clip, but `LanguageSwitchAgent`'s boundary verification caught the English switch from 19.0s to 27.0s and recovered both closing English sentences in `briefing_v1.md`. However, because `ActionExtractorAgent` reads the initial transcript in parallel, a few early translation artifacts (such as "within a week" instead of "Friday") still appeared in `action_items.json`.
